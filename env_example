@@ -1,0 +1,13 @@
+GEMINI_API_KEY=pega-aqui-tu-llave
+GEMINI_MODEL=gemini-3.1-flash-lite
+VALUA_CORREO_ASESOR=tu-correo@example.com
+# Opcional: LangSmith
+LANGSMITH_TRACING=false
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT=valua-4.4
+# Opcional: Google Sheets fuera de Colab
+GOOGLE_SERVICE_ACCOUNT_JSON=
+VALUA_SHEET_URL=
+# Opcional: correo real
+GMAIL_USER=
+GMAIL_APP_PASSWORD=
